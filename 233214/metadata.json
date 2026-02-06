@@ -1,0 +1,7 @@
+{
+  "name": "FoodieDash - Premium Food Delivery",
+  "description": "A high-end food delivery platform featuring multiple cuisines, smart filtering, and an AI-powered meal assistant using Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
